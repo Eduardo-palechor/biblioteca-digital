@@ -1,0 +1,21 @@
+name: app_flutter
+description: Biblioteca Digital en Flutter
+
+publish_to: "none" # para proyectos locales
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"   # 👈 agrega esto
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  provider: ^6.0.5
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
